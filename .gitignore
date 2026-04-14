@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# Models (large binary files — use MLflow registry instead)
+ml/models/*.h5
+ml/models/*.pkl
+ml/models/*.joblib
+
+# Data
+data/
+*.parquet
+*.csv
+*.json.gz
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Docker volumes
+pgdata/
+miniodata/
+mlflowdata/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# MLflow
+mlflow.db
+mlartifacts/
+
+# Airflow
+airflow.db
+airflow/logs/
