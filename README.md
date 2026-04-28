@@ -294,10 +294,3 @@ make rebuild     # Full clean rebuild of Docker images
 - [ ] Transformer-based weather model (replacing LSTM)
 - [ ] Air quality index (AQI) prediction
 
-
-
----
-
-## 📄 License
-
-MIT © 2025 SkyCast — free to use, modify, and distribute.
